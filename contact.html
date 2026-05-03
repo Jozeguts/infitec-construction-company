@@ -1,0 +1,368 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+     <link rel="icon" type="image/jpeg" href="images/Logo.jpg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>InfitechBuild Construction Company - Building Your Vision</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/contact.css" />
+    <link rel="stylesheet" href="css/index.css">
+    <!-- Font Awesome for icons -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css"
+    />
+  </head>
+  <body>
+    <!-- Navigation -->
+    <navbar-component></navbar-component>
+    <script src="js/navbar-component.js"></script>
+    <!-- Page Header -->
+    <header class="page-header">
+      <div class="container">
+        <div class="row">
+          <div class="col-lg-12 text-center">
+            <h1 style="color: aliceblue">Contact Us</h1>
+            <p class="lead" style="color: aliceblue">
+              We're here to help and answer any questions you might have
+            </p>
+          </div>
+        </div>
+      </div>
+    </header>
+    <!-- Contact Section -->
+    <section class="contact-section py-5">
+      <div class="container">
+        <div class="row">
+          <!-- Contact Form -->
+          <div class="col-lg-6 mb-4">
+            <div class="card shadow">
+              <div class="card-body">
+                <h3 class="mb-4">Send us a Message</h3>
+                <div id="alertContainer"></div>
+                <form action="https://api.web3forms.com/submit" method="POST">
+                   <input type="hidden" name="access_key" value="b1a4e0eb-4775-409d-b23b-7d1077ae5b84">
+                  <div class="mb-3">
+                    <label for="name" class="form-label">Name *</label>
+                    <input
+                      type="text"
+                      class="form-control"
+                      id="name"
+                      name="name"
+                      required
+                    />
+                    <div class="error-message" id="nameError"></div>
+                  </div>
+                  <div class="mb-3">
+                    <label for="email" class="form-label">Email *</label>
+                    <input
+                      type="email"
+                      class="form-control"
+                      id="email"
+                      name="email"
+                      required
+                    />
+                    <div class="error-message" id="emailError"></div>
+                  </div>
+                  <div class="mb-3">
+                    <label for="phone" class="form-label"
+                      >Phone (optional)</label
+                    >
+                    <input
+                      type="tel"
+                      class="form-control"
+                      id="phone"
+                      name="phone"
+                    />
+                    <div class="error-message" id="phoneError"></div>
+                  </div>
+                  <div class="mb-3">
+                    <label for="inquiryType" class="form-label"
+                      >Inquiry Type *</label
+                    >
+                    <select
+                      class="form-select"
+                      id="inquiryType"
+                      name="inquiry_type"
+                      required
+                    >
+                      <option value="">Select an option</option>
+                      <option value="General">General Inquiry</option>
+                      <option value="Planning">Planning & Design</option>
+                      <option value="Construction">
+                        Construction & Management
+                      </option>
+                      <option value="Interior">Interior Design</option>
+                      <option value="Finishing">Finishing</option>
+                      <option value="Billing">Billing Inquiry</option>
+                       <option value="Consultation">Consultation</option>
+                    </select>
+                    <div class="error-message" id="inquiryTypeError"></div>
+                  </div>
+                  <div class="mb-3">
+                    <label for="message" class="form-label">Message *</label>
+                    <textarea
+                      class="form-control"
+                      id="message"
+                      name="message"
+                      rows="4"
+                      required
+                    ></textarea>
+                    <div class="error-message" id="messageError"></div>
+                  </div>
+                  <button
+                    type="submit"
+                    class="btn btn-primary w-100"
+                    id="submitBtn"
+                  >
+                    <span id="submitText">Send Message</span>
+                    <span id="loadingSpinner" class="spinner d-none"></span>
+                  </button>
+                </form>
+              </div>
+            </div>
+          </div>
+          <!-- Contact Information -->
+          <div class="col-lg-6">
+            <div class="contact-info">
+              <h3>Get in Touch</h3>
+              <p class="mb-4 text-success">
+                We're here to help you on your journey to healing and growth.
+              </p>
+              <h4>Office Hours</h4>
+              <p class="text-success">
+                Monday - Friday: 9:00 AM - 5:00 PM<br />
+                Saturday: 9:00 AM - 1:00 PM<br />
+                Sunday: Closed
+              </p>
+              <p class="text-success">Virtual appointments also available!</p>
+              <h4>Contact Details</h4>
+              <p>
+                <i
+                  class="fas fa-map-marker-alt me-2"
+                  style="color: #002244"
+                ></i>
+                5lewisplace woodland montclair , Durban<br />
+                <i class="fas fa-phone me-2"></i>
+                <a href="tel:+256123456789">+277 826 86495</a><br />
+                <i class="fas fa-envelope me-2"></i>
+                <a href="mailto: infitechpoint@gmail.com"> infitechpoint@gmail.com</a>
+              </p>
+              <!-- Google Map -->
+              <div class="map-container mt-4">
+                <iframe
+                  src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3989.7573641255247!2d32.5726!3d0.3176!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMMKwMTknMDMuNCJOIDMywrAzNCcyMS40IkU!5e0!3m2!1sen!2sug!4v1234567890"
+                  width="100%"
+                  height="300"
+                  style="border: 0"
+                  allowfullscreen=""
+                  loading="lazy"
+                >
+                </iframe>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!--Loader effect-->
+    <div class="loader-overlay">
+      <div class="modern-loader">
+        <div class="dot dot1"></div>
+        <div class="dot dot2"></div>
+        <div class="dot dot3"></div>
+        <div class="dot dot1"></div>
+        <div class="dot dot2"></div>
+        <div class="dot dot3"></div>
+      </div>
+    </div>
+ <!-- Footer -->
+    <footer-component></footer-component>
+    <script src="js/footer-component.js"></script>
+    <!-- Bootstrap JavaScript -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/index.js"></script>
+    <script>
+      // Client-side validation only, and success popup if redirected with success param.
+      document.addEventListener("DOMContentLoaded", function() {
+        const form = document.getElementById("contactForm");
+        const submitBtn = document.getElementById("submitBtn");
+        const submitText = document.getElementById("submitText");
+        const loadingSpinner = document.getElementById("loadingSpinner");
+        const alertContainer = document.getElementById("alertContainer");
+
+        // Show success popup if redirected with ?success=1
+        const urlParams = new URLSearchParams(window.location.search);
+        if (urlParams.get('success') === '1') {
+          showAlert('Thank you! Your message has been received.', 'success');
+        } else if (urlParams.get('error')) {
+          showAlert('Sorry, there was an error sending your message. Please try again.', 'danger');
+        }
+
+        function showAlert(message, type) {
+          const alertHtml = `
+            <div class="alert alert-${type} alert-dismissible fade show" role="alert">
+                ${message}
+                <button type="button" class="btn-close" data-bs-dismiss="alert"></button>
+            </div>
+          `;
+          alertContainer.innerHTML = alertHtml;
+          if (type === "success") {
+            setTimeout(() => {
+              const alert = alertContainer.querySelector(".alert");
+              if (alert) {
+                alert.remove();
+              }
+              // Remove ?success=1 from URL after showing
+              if (window.history.replaceState) {
+                const url = window.location.origin + window.location.pathname;
+                window.history.replaceState({}, document.title, url);
+              }
+            }, 4000);
+          }
+        }
+
+        function displayFieldError(fieldName, errorMessage, isValid) {
+          const field = document.getElementById(fieldName);
+          const errorElement = document.getElementById(fieldName + "Error");
+          if (isValid) {
+            field.classList.remove("is-invalid");
+            field.classList.add("is-valid");
+            errorElement.textContent = "";
+          } else {
+            field.classList.remove("is-valid");
+            field.classList.add("is-invalid");
+            errorElement.textContent = errorMessage;
+          }
+        }
+
+        function clearError(fieldName) {
+          const field = document.getElementById(fieldName);
+          const errorElement = document.getElementById(fieldName + "Error");
+          field.classList.remove("is-invalid", "is-valid");
+          errorElement.textContent = "";
+        }
+
+        function validateField(fieldName) {
+          const field = document.getElementById(fieldName);
+          const value = field.value.trim();
+          let isValid = true;
+          let errorMessage = "";
+          switch (fieldName) {
+            case "name":
+              if (!value) {
+                errorMessage = "Name is required";
+                isValid = false;
+              } else if (value.length < 2) {
+                errorMessage = "Name must be at least 2 characters long";
+                isValid = false;
+              } else if (!/^[a-zA-Z\s]+$/.test(value)) {
+                errorMessage = "Name can only contain letters and spaces";
+                isValid = false;
+              }
+              break;
+            case "email":
+              if (!value) {
+                errorMessage = "Email is required";
+                isValid = false;
+              } else if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(value)) {
+                errorMessage = "Please enter a valid email address";
+                isValid = false;
+              }
+              break;
+            case "phone":
+              if (value && !/^[\+]?[0-9\s\-\(\)]{10,}$/.test(value)) {
+                errorMessage = "Please enter a valid phone number";
+                isValid = false;
+              }
+              break;
+            case "inquiryType":
+              if (!value) {
+                errorMessage = "Please select an inquiry type";
+                isValid = false;
+              }
+              break;
+            case "message":
+              if (!value) {
+                errorMessage = "Message is required";
+                isValid = false;
+              } else if (value.length < 10) {
+                errorMessage = "Message must be at least 10 characters long";
+                isValid = false;
+              }
+              break;
+          }
+          displayFieldError(fieldName, errorMessage, isValid);
+          return isValid;
+        }
+
+        function validateAllFields() {
+          const fields = ["name", "email", "phone", "inquiryType", "message"];
+          let isFormValid = true;
+          fields.forEach((field) => {
+            const isFieldValid = validateField(field);
+            if (!isFieldValid) {
+              isFormValid = false;
+            }
+          });
+          return isFormValid;
+        }
+
+        function clearAllErrors() {
+          const fields = ["name", "email", "phone", "inquiryType", "message"];
+          fields.forEach((field) => {
+            clearError(field);
+          });
+        }
+
+        form.addEventListener("submit", function(e) {
+          clearAllErrors();
+          if (!validateAllFields()) {
+            e.preventDefault();
+            return;
+          }
+          // Show loading spinner while submitting
+          submitBtn.disabled = true;
+          submitText.textContent = "Sending...";
+          loadingSpinner.classList.remove("d-none");
+        });
+      });
+      // Styles for validation and spinner
+      const style = document.createElement("style");
+      style.textContent = `
+    .form-control.is-invalid {
+        border-color: #dc3545;
+    }
+    .form-control.is-valid {
+        border-color: #198754;
+    }
+    .error-message {
+        color: #dc3545;
+        font-size: 0.875rem;
+        margin-top: 0.25rem;
+    }
+    .spinner {
+        display: inline-block;
+        width: 1rem;
+        height: 1rem;
+        border: 2px solid #ffffff;
+        border-radius: 50%;
+        border-top-color: transparent;
+        animation: spin 1s ease-in-out infinite;
+    }
+    @keyframes spin {
+        to { transform: rotate(360deg); }
+    }
+    .form-container.loading {
+        opacity: 0.7;
+        pointer-events: none;
+    }
+`;
+      document.head.appendChild(style);
+    </script>
+  </body>
+</html>

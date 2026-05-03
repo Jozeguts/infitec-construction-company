@@ -1,0 +1,589 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+     <link rel="icon" type="image/jpeg" href="images/Logo.jpg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>InfitechBuild Construction Company - Building Your Vision</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/faq.css" />
+    <link rel="stylesheet" href="css/index.css" />
+    <!-- Font Awesome for icons -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css"
+    />
+  </head>
+
+  <body>
+    <!-- Navigation -->
+    <navbar-component></navbar-component>
+    <script src="js/navbar-component.js"></script>
+
+
+    <!--Loader effect-->
+    <div class="loader-overlay">
+      <div class="modern-loader">
+        <div class="dot dot1"></div>
+        <div class="dot dot2"></div>
+        <div class="dot dot3"></div>
+        <div class="dot dot1"></div>
+        <div class="dot dot2"></div>
+        <div class="dot dot3"></div>
+      </div>
+    </div>
+
+    <!-- FAQ Hero Section -->
+    <section
+      class="faq-hero-section py-5 text-center text-white position-relative"
+      style="
+        background: linear-gradient(
+          (rgba(0, 0, 0, 0.05) 50%) rgba(0, 0, 0, 0.05) 50%
+        );
+      "
+    >
+      <div class="container position-relative" style="z-index: 2">
+        <h1
+          class="display-5 fw-bold mb-3 animate__animated animate__fadeInDown"
+        >
+          Frequently Asked Questions
+        </h1>
+        <p class="lead mb-0 animate__animated animate__fadeInUp">
+          Find answers to common questions about our services, process, and
+          company.
+        </p>
+      </div>
+      <div
+        class="faq-hero-bg position-absolute top-0 start-0 w-100 h-100"
+        style="
+          background: url('images/blueprints-1837238_1280.jpg') center/cover
+            no-repeat fixed;
+          opacity: 0.08;
+          z-index: 1;
+        "
+      ></div>
+    </section>
+
+    <!-- Quick Contact CTA -->
+    <section class="faq-cta-section py-4 bg-warning text-dark text-center">
+      <div class="container">
+        <h5 class="mb-2 fw-bold">
+          <i class="fas fa-question-circle me-2"></i>Still have questions?
+        </h5>
+        <p class="mb-2">
+          Contact our support team for personalized assistance or to discuss
+          your project needs.
+        </p>
+        <a href="contact.html" class="btn btn-primary btn-lg me-2"
+          ><i class="fas fa-envelope me-1"></i>Contact Us</a
+        >
+        <a href="tel:+27782686495" class="btn btn-outline-success btn-lg"
+          ><i class="fas fa-phone me-1"></i>+27 78 268 6495</a
+        >
+      </div>
+    </section>
+
+    <!-- FAQ Accordion Section -->
+    <section class="faq-section py-5 bg-light">
+      <div class="container">
+        <div class="row justify-content-center mb-4">
+          <div class="col-lg-8 text-center">
+            <h2 class="section-title mb-3">Your Questions Answered</h2>
+            <p class="lead">
+              If you don't find your answer here, feel free to contact us
+              directly.
+            </p>
+          </div>
+        </div>
+        <div class="row justify-content-center">
+          <div class="col-lg-10">
+            <div class="accordion" id="faqAccordion">
+              <!-- FAQ 1 -->
+              <div class="accordion-item">
+                <h2 class="accordion-header" id="faqHeading1">
+                  <button
+                    class="accordion-button"
+                    type="button"
+                    data-bs-toggle="collapse"
+                    data-bs-target="#faqCollapse1"
+                    aria-expanded="true"
+                    aria-controls="faqCollapse1"
+                  >
+                    What services does InfitechBuild Construction Company offer?
+                  </button>
+                </h2>
+                <div
+                  id="faqCollapse1"
+                  class="accordion-collapse collapse show"
+                  aria-labelledby="faqHeading1"
+                  data-bs-parent="#faqAccordion"
+                >
+                  <div class="accordion-body">
+                    We offer a full range of construction services including
+                    planning, architectural design, engineering, project
+                    management, interior finishing, inspections, and project
+                    handover for residential, commercial, and industrial
+                    projects.
+                  </div>
+                </div>
+              </div>
+              <!-- FAQ 2 -->
+              <div class="accordion-item">
+                <h2 class="accordion-header" id="faqHeading2">
+                  <button
+                    class="accordion-button collapsed"
+                    type="button"
+                    data-bs-toggle="collapse"
+                    data-bs-target="#faqCollapse2"
+                    aria-expanded="false"
+                    aria-controls="faqCollapse2"
+                  >
+                    How do I request a quote or start a project?
+                  </button>
+                </h2>
+                <div
+                  id="faqCollapse2"
+                  class="accordion-collapse collapse"
+                  aria-labelledby="faqHeading2"
+                  data-bs-parent="#faqAccordion"
+                >
+                  <div class="accordion-body">
+                    You can request a quote or start your project by contacting
+                    us through our <a href="contact.html">Contact Us</a> page,
+                    calling our office, or sending us an email. Our team will
+                    respond promptly to discuss your needs and next steps.
+                  </div>
+                </div>
+              </div>
+              <!-- FAQ 3 -->
+              <div class="accordion-item">
+                <h2 class="accordion-header" id="faqHeading3">
+                  <button
+                    class="accordion-button collapsed"
+                    type="button"
+                    data-bs-toggle="collapse"
+                    data-bs-target="#faqCollapse3"
+                    aria-expanded="false"
+                    aria-controls="faqCollapse3"
+                  >
+                    Are you licensed and insured?
+                  </button>
+                </h2>
+                <div
+                  id="faqCollapse3"
+                  class="accordion-collapse collapse"
+                  aria-labelledby="faqHeading3"
+                  data-bs-parent="#faqAccordion"
+                >
+                  <div class="accordion-body">
+                    Yes, InfitechBuild Construction Company is fully licensed,
+                    insured, and registered with all relevant authorities. Our
+                    professionals are certified and we adhere to the highest
+                    industry standards.
+                  </div>
+                </div>
+              </div>
+              <!-- FAQ 4 -->
+              <div class="accordion-item">
+                <h2 class="accordion-header" id="faqHeading4">
+                  <button
+                    class="accordion-button collapsed"
+                    type="button"
+                    data-bs-toggle="collapse"
+                    data-bs-target="#faqCollapse4"
+                    aria-expanded="false"
+                    aria-controls="faqCollapse4"
+                  >
+                    How long does a typical project take?
+                  </button>
+                </h2>
+                <div
+                  id="faqCollapse4"
+                  class="accordion-collapse collapse"
+                  aria-labelledby="faqHeading4"
+                  data-bs-parent="#faqAccordion"
+                >
+                  <div class="accordion-body">
+                    Project timelines vary depending on the size and complexity
+                    of the work. After an initial consultation, we provide a
+                    detailed schedule and keep you updated throughout the
+                    process.
+                  </div>
+                </div>
+              </div>
+              <!-- FAQ 5 -->
+              <div class="accordion-item">
+                <h2 class="accordion-header" id="faqHeading5">
+                  <button
+                    class="accordion-button collapsed"
+                    type="button"
+                    data-bs-toggle="collapse"
+                    data-bs-target="#faqCollapse5"
+                    aria-expanded="false"
+                    aria-controls="faqCollapse5"
+                  >
+                    Do you offer warranties or after-project support?
+                  </button>
+                </h2>
+                <div
+                  id="faqCollapse5"
+                  class="accordion-collapse collapse"
+                  aria-labelledby="faqHeading5"
+                  data-bs-parent="#faqAccordion"
+                >
+                  <div class="accordion-body">
+                    Yes, we stand by our work and offer warranties on completed
+                    projects. We also provide ongoing support and maintenance as
+                    needed.
+                  </div>
+                </div>
+              </div>
+              <!-- FAQ 6 -->
+              <div class="accordion-item">
+                <h2 class="accordion-header" id="faqHeading6">
+                  <button
+                    class="accordion-button collapsed"
+                    type="button"
+                    data-bs-toggle="collapse"
+                    data-bs-target="#faqCollapse6"
+                    aria-expanded="false"
+                    aria-controls="faqCollapse6"
+                  >
+                    Can you help with design and planning?
+                  </button>
+                </h2>
+                <div
+                  id="faqCollapse6"
+                  class="accordion-collapse collapse"
+                  aria-labelledby="faqHeading6"
+                  data-bs-parent="#faqAccordion"
+                >
+                  <div class="accordion-body">
+                    Absolutely! Our team includes architects and designers who
+                    can assist with every aspect of planning and design,
+                    ensuring your project meets your vision and requirements.
+                  </div>
+                </div>
+              </div>
+              <!-- FAQ 7 -->
+              <div class="accordion-item">
+                <h2 class="accordion-header" id="faqHeading7">
+                  <button
+                    class="accordion-button collapsed"
+                    type="button"
+                    data-bs-toggle="collapse"
+                    data-bs-target="#faqCollapse7"
+                    aria-expanded="false"
+                    aria-controls="faqCollapse7"
+                  >
+                    What areas do you serve?
+                  </button>
+                </h2>
+                <div
+                  id="faqCollapse7"
+                  class="accordion-collapse collapse"
+                  aria-labelledby="faqHeading7"
+                  data-bs-parent="#faqAccordion"
+                >
+                  <div class="accordion-body">
+                    We serve clients across Uganda and the surrounding region.
+                    For special projects, we are open to working in other
+                    locations as well.
+                  </div>
+                </div>
+              </div>
+              <!-- FAQ 8 -->
+              <div class="accordion-item">
+                <h2 class="accordion-header" id="faqHeading8">
+                  <button
+                    class="accordion-button collapsed"
+                    type="button"
+                    data-bs-toggle="collapse"
+                    data-bs-target="#faqCollapse8"
+                    aria-expanded="false"
+                    aria-controls="faqCollapse8"
+                  >
+                    How do you ensure safety on your projects?
+                  </button>
+                </h2>
+                <div
+                  id="faqCollapse8"
+                  class="accordion-collapse collapse"
+                  aria-labelledby="faqHeading8"
+                  data-bs-parent="#faqAccordion"
+                >
+                  <div class="accordion-body">
+                    Safety is a top priority. We follow strict safety protocols,
+                    provide ongoing training, and ensure all team members are
+                    equipped with the necessary safety gear and knowledge.
+                  </div>
+                </div>
+              </div>
+              <!-- FAQ 9 -->
+              <div class="accordion-item">
+                <h2 class="accordion-header" id="faqHeading9">
+                  <button
+                    class="accordion-button collapsed"
+                    type="button"
+                    data-bs-toggle="collapse"
+                    data-bs-target="#faqCollapse9"
+                    aria-expanded="false"
+                    aria-controls="faqCollapse9"
+                  >
+                    How can I contact you for more information?
+                  </button>
+                </h2>
+                <div
+                  id="faqCollapse9"
+                  class="accordion-collapse collapse"
+                  aria-labelledby="faqHeading9"
+                  data-bs-parent="#faqAccordion"
+                >
+                  <div class="accordion-body">
+                    You can reach us via our
+                    <a href="contact.html">Contact Us</a> page, by phone, or by
+                    email. We are always happy to answer your questions and
+                    provide more details.
+                  </div>
+                </div>
+              </div>
+              <!-- FAQ 10 -->
+              <div class="accordion-item">
+                <h2 class="accordion-header" id="faqHeading10">
+                  <button
+                    class="accordion-button collapsed"
+                    type="button"
+                    data-bs-toggle="collapse"
+                    data-bs-target="#faqCollapse10"
+                    aria-expanded="false"
+                    aria-controls="faqCollapse10"
+                  >
+                    Can you handle green building and sustainable construction?
+                  </button>
+                </h2>
+                <div
+                  id="faqCollapse10"
+                  class="accordion-collapse collapse"
+                  aria-labelledby="faqHeading10"
+                  data-bs-parent="#faqAccordion"
+                >
+                  <div class="accordion-body">
+                    Yes, we are committed to sustainability and can incorporate
+                    green building practices, energy-efficient materials, and
+                    eco-friendly solutions into your project.
+                  </div>
+                </div>
+              </div>
+              <!-- FAQ 11 -->
+              <div class="accordion-item">
+                <h2 class="accordion-header" id="faqHeading11">
+                  <button
+                    class="accordion-button collapsed"
+                    type="button"
+                    data-bs-toggle="collapse"
+                    data-bs-target="#faqCollapse11"
+                    aria-expanded="false"
+                    aria-controls="faqCollapse11"
+                  >
+                    Do you provide project updates and site visits?
+                  </button>
+                </h2>
+                <div
+                  id="faqCollapse11"
+                  class="accordion-collapse collapse"
+                  aria-labelledby="faqHeading11"
+                  data-bs-parent="#faqAccordion"
+                >
+                  <div class="accordion-body">
+                    Absolutely! We keep clients informed with regular updates,
+                    progress photos, and welcome site visits by appointment to
+                    ensure transparency and satisfaction.
+                  </div>
+                </div>
+              </div>
+              <!-- FAQ 12 -->
+              <div class="accordion-item">
+                <h2 class="accordion-header" id="faqHeading12">
+                  <button
+                    class="accordion-button collapsed"
+                    type="button"
+                    data-bs-toggle="collapse"
+                    data-bs-target="#faqCollapse12"
+                    aria-expanded="false"
+                    aria-controls="faqCollapse12"
+                  >
+                    What payment options do you accept?
+                  </button>
+                </h2>
+                <div
+                  id="faqCollapse12"
+                  class="accordion-collapse collapse"
+                  aria-labelledby="faqHeading12"
+                  data-bs-parent="#faqAccordion"
+                >
+                  <div class="accordion-body">
+                    We accept various payment methods including bank transfer,
+                    mobile money, and cheque. Payment schedules are discussed
+                    and agreed upon before project commencement.
+                  </div>
+                </div>
+              </div>
+              <!-- FAQ 13 -->
+              <div class="accordion-item">
+                <h2 class="accordion-header" id="faqHeading13">
+                  <button
+                    class="accordion-button collapsed"
+                    type="button"
+                    data-bs-toggle="collapse"
+                    data-bs-target="#faqCollapse13"
+                    aria-expanded="false"
+                    aria-controls="faqCollapse13"
+                  >
+                    Can you help with permits and approvals?
+                  </button>
+                </h2>
+                <div
+                  id="faqCollapse13"
+                  class="accordion-collapse collapse"
+                  aria-labelledby="faqHeading13"
+                  data-bs-parent="#faqAccordion"
+                >
+                  <div class="accordion-body">
+                    Yes, our team can assist with obtaining all necessary
+                    permits and approvals to ensure your project complies with
+                    local regulations.
+                  </div>
+                </div>
+              </div>
+              <!-- FAQ 14 -->
+              <div class="accordion-item">
+                <h2 class="accordion-header" id="faqHeading14">
+                  <button
+                    class="accordion-button collapsed"
+                    type="button"
+                    data-bs-toggle="collapse"
+                    data-bs-target="#faqCollapse14"
+                    aria-expanded="false"
+                    aria-controls="faqCollapse14"
+                  >
+                    Do you offer free consultations?
+                  </button>
+                </h2>
+                <div
+                  id="faqCollapse14"
+                  class="accordion-collapse collapse"
+                  aria-labelledby="faqHeading14"
+                  data-bs-parent="#faqAccordion"
+                >
+                  <div class="accordion-body">
+                    Yes, we offer free initial consultations to discuss your
+                    project ideas, budget, and requirements.
+                  </div>
+                </div>
+              </div>
+              <!-- FAQ 15 -->
+              <div class="accordion-item">
+                <h2 class="accordion-header" id="faqHeading15">
+                  <button
+                    class="accordion-button collapsed"
+                    type="button"
+                    data-bs-toggle="collapse"
+                    data-bs-target="#faqCollapse15"
+                    aria-expanded="false"
+                    aria-controls="faqCollapse15"
+                  >
+                    Can I see examples of your previous work?
+                  </button>
+                </h2>
+                <div
+                  id="faqCollapse15"
+                  class="accordion-collapse collapse"
+                  aria-labelledby="faqHeading15"
+                  data-bs-parent="#faqAccordion"
+                >
+                  <div class="accordion-body">
+                    Certainly! Please visit our
+                    <a href="projects.html">Projects</a> page to view a
+                    portfolio of our completed work.
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Why Choose Us Section -->
+    <section class="why-choose-us-section py-5 bg-white border-top">
+      <div class="container">
+        <div class="row justify-content-center mb-4">
+          <div class="col-lg-8 text-center">
+            <h2 class="section-title mb-3">Why Choose InfitechBuild?</h2>
+            <p class="lead">
+              We go beyond construction &mdash; we build trust, relationships,
+              and lasting value.
+            </p>
+          </div>
+        </div>
+        <div class="row g-4">
+          <div class="col-md-4">
+            <div
+              class="card h-100 shadow-sm border-0 text-center animate__animated animate__fadeInUp"
+            >
+              <div class="card-body">
+                <i
+                  class="fas fa-user-tie fa-3x mb-3"
+                  style="color: #003366"
+                ></i>
+                <h5 class="card-title mb-2">Experienced Professionals</h5>
+                <p class="card-text">
+                  Our team brings decades of combined experience in
+                  construction, engineering, and project management.
+                </p>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-4">
+            <div
+              class="card h-100 shadow-sm border-0 text-center animate__animated animate__fadeInUp"
+              style="animation-delay: 0.2s"
+            >
+              <div class="card-body">
+                <i class="fas fa-handshake fa-3x mb-3 text-success"></i>
+                <h5 class="card-title mb-2">Client-Focused Approach</h5>
+                <p class="card-text">
+                  We listen, communicate, and tailor our solutions to meet your
+                  unique needs and vision.
+                </p>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-4">
+            <div
+              class="card h-100 shadow-sm border-0 text-center animate__animated animate__fadeInUp"
+              style="animation-delay: 0.4s"
+            >
+              <div class="card-body">
+                <i class="fas fa-award fa-3x mb-3 text-warning"></i>
+                <h5 class="card-title mb-2">Quality & Integrity</h5>
+                <p class="card-text">
+                  We are committed to delivering top-quality results with
+                  honesty, transparency, and ethical standards.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+ <!-- Footer -->
+    <footer-component></footer-component>
+    <script src="js/footer-component.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/index.js"></script>
+  </body>
+</html>

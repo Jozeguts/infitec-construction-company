@@ -1,0 +1,615 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+     <link rel="icon" type="image/jpeg" href="images/Logo.jpg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>InfitechBuild Construction Company - Building Your Vision</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/index.css" />
+    <link rel="stylesheet" href="css/news.css" />
+    <!-- Font Awesome for icons -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css"
+    />
+  </head>
+
+  <body>
+    <!-- Navigation -->
+    <nav aria-label="Main Navigation">
+      <navbar-component></navbar-component>
+    </nav>
+    <script src="js/navbar-component.js"></script>
+
+    <!--Loader effect-->
+    <div class="loader-overlay" aria-busy="true" aria-live="polite">
+      <div class="modern-loader" role="status" aria-label="Loading">
+        <div class="dot dot1"></div>
+        <div class="dot dot2"></div>
+        <div class="dot dot3"></div>
+        <div class="dot dot1"></div>
+        <div class="dot dot2"></div>
+        <div class="dot dot3"></div>
+      </div>
+    </div>
+
+    <!-- News Main Content -->
+    <main class="news-main-section py-5" style="background: #f8f9fa">
+      <div class="container">
+        <!-- News Hero -->
+        <section class="mb-5">
+          <div class="row align-items-center">
+            <div class="col-lg-7">
+              <h1 class="display-3 fw-bold mb-3 mt-5 gradient-text">
+                Latest News & Updates
+              </h1>
+              <p class="lead fs-4 mb-4">
+                <span class="highlight-bg shadow-sm px-2 py-1 rounded-3">
+                  Stay informed with the latest news, project milestones, and
+                  industry insights from InfitechBuild.
+                </span>
+              </p>
+              <div class="d-flex flex-wrap gap-2 mb-3">
+                <button
+                  class="btn btn-gradient btn-sm filter-btn active"
+                  data-filter="all"
+                >
+                  All
+                </button>
+                <button
+                  class="btn btn-outline-secondary btn-sm filter-btn"
+                  data-filter="projects"
+                >
+                  Projects
+                </button>
+                <button
+                  class="btn btn-outline-secondary btn-sm filter-btn"
+                  data-filter="awards"
+                >
+                  Awards
+                </button>
+                <button
+                  class="btn btn-outline-secondary btn-sm filter-btn"
+                  data-filter="innovation"
+                >
+                  Innovation
+                </button>
+              </div>
+            </div>
+            <div class="col-lg-5 text-center">
+              <div
+                class="why-img-advanced position-relative overflow-hidden rounded-5 shadow-lg"
+              >
+                <img
+                  src="images/construction-site-4020496_1280.jpg"
+                  alt="Construction site with cranes and buildings at sunset, representing newsroom"
+                  class="img-fluid rounded-5"
+                  style="
+                    object-fit: cover;
+                    width: 100%;
+                    min-height: 220px;
+                    max-height: 320px;
+                  "
+                  loading="lazy"
+                />
+                <div class="why-img-overlay"></div>
+                <div class="why-img-glass"></div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- Current News Section -->
+        <section class="mb-5">
+          <h2 class="gradient-text mb-4">Current News</h2>
+          <div class="row gy-4" id="currentNews">
+            <div class="col-md-6 news-card" data-category="projects">
+              <div class="card glass-card border-0 shadow-lg h-100">
+                <div class="card-img-top-wrapper position-relative">
+                  <img
+                    src="images/home-2486092_1280.jpg"
+                    class="card-img-top rounded-top-4"
+                    alt="Modern apartment building for project launch"
+                    style="object-fit: cover; height: 200px"
+                    loading="lazy"
+                  />
+                  <span class="img-badge"><i class="fas fa-bolt"></i></span>
+                </div>
+                <div class="card-body">
+                  <h4 class="card-title mb-2">
+                    New Project Launch: Urban Residences
+                  </h4>
+                  <p class="card-text">
+                    InfitechBuild breaks ground on a new luxury apartment
+                    complex in Durban, setting new standards for urban living.
+                  </p>
+                  <div class="d-flex align-items-center gap-2 mt-3">
+                    <i class="far fa-calendar-alt text-warning"></i>
+                    <span class="text-muted small">July 2025</span>
+                  </div>
+                  <button
+                    class="btn btn-link p-0 mt-2 text-decoration-none text-primary read-more-btn"
+                    data-title="New Project Launch: Urban Residences"
+                    data-content="InfitecBuild breaks ground on a new luxury apartment complex in Kampala, setting new standards for urban living. The project features eco-friendly materials, smart home technology, and community spaces designed for modern lifestyles."
+                  >
+                    Read more <i class="fas fa-arrow-right"></i>
+                  </button>
+                </div>
+              </div>
+            </div>
+            <div class="col-md-6 news-card" data-category="awards">
+              <div class="card glass-card border-0 shadow-lg h-100">
+                <div class="card-img-top-wrapper position-relative">
+                  <img
+                    src="images/engineer4.jpg"
+                    class="card-img-top rounded-top-4"
+                    alt="Award ceremony background"
+                    style="object-fit: cover; height: 200px"
+                    loading="lazy"
+                  />
+                  <span class="img-badge"><i class="fas fa-trophy"></i></span>
+                </div>
+                <div class="card-body">
+                  <h4 class="card-title mb-2">
+                    InfitechBuild Wins Safety Award
+                  </h4>
+                  <p class="card-text">
+                    Recognized for outstanding safety practices, our team
+                    received the 2025 National Construction Safety Award.
+                  </p>
+                  <div class="d-flex align-items-center gap-2 mt-3">
+                    <i class="far fa-calendar-alt text-warning"></i>
+                    <span class="text-muted small">June 2025</span>
+                  </div>
+                  <button
+                    class="btn btn-link p-0 mt-2 text-decoration-none text-primary read-more-btn"
+                    data-title="InfitecBuild Wins Safety Award"
+                    data-content="InfitecBuild was honored with the 2025 National Construction Safety Award for our commitment to safe work environments, rigorous training, and zero-incident record on major projects."
+                  >
+                    Read more <i class="fas fa-arrow-right"></i>
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- Trending News Section -->
+        <section class="mb-5">
+          <h2 class="gradient-text mb-4">Trending</h2>
+          <div class="row gy-4" id="trendingNews">
+            <div class="col-md-4 news-card" data-category="innovation">
+              <div class="card glass-card border-0 shadow-lg h-100">
+                <div class="card-img-top-wrapper position-relative">
+                  <img
+                    src="images/beautiful-view-construction-site-city-sunset.jpg"
+                    class="card-img-top rounded-top-4"
+                    alt="Construction site at sunset, innovation"
+                    style="object-fit: cover; height: 200px"
+                    loading="lazy"
+                  />
+                  <span class="img-badge"
+                    ><i class="fas fa-lightbulb"></i
+                  ></span>
+                </div>
+                <div class="card-body">
+                  <h4 class="card-title mb-2">
+                    Sustainable Building Innovations
+                  </h4>
+                  <p class="card-text">
+                    Discover how InfitechBuild is integrating green technologies
+                    and eco-friendly materials in all new projects.
+                  </p>
+                  <div class="d-flex align-items-center gap-2 mt-3">
+                    <i class="far fa-calendar-alt text-warning"></i>
+                    <span class="text-muted small">May 2025</span>
+                  </div>
+                  <button
+                    class="btn btn-link p-0 mt-2 text-decoration-none text-primary read-more-btn"
+                    data-title="Sustainable Building Innovations"
+                    data-content="Our latest projects feature solar integration, rainwater harvesting, and recycled materials, demonstrating our leadership in sustainable construction."
+                  >
+                    Read more <i class="fas fa-arrow-right"></i>
+                  </button>
+                </div>
+              </div>
+            </div>
+            <div class="col-md-4 news-card" data-category="projects">
+              <div class="card glass-card border-0 shadow-lg h-100">
+                <div class="card-img-top-wrapper position-relative">
+                  <img
+                    src="images/Building2.jpg"
+                    class="card-img-top rounded-top-4"
+                    alt="High-rise building, trending project"
+                    style="object-fit: cover; height: 200px"
+                    loading="lazy"
+                  />
+                  <span class="img-badge"><i class="fas fa-fire"></i></span>
+                </div>
+                <div class="card-body">
+                  <h4 class="card-title mb-2">
+                    Skyline Tower Nears Completion
+                  </h4>
+                  <p class="card-text">
+                    Our flagship high-rise project is trending for its
+                    innovative design and rapid progress.
+                  </p>
+                  <div class="d-flex align-items-center gap-2 mt-3">
+                    <i class="far fa-calendar-alt text-warning"></i>
+                    <span class="text-muted small">April 2025</span>
+                  </div>
+                  <button
+                    class="btn btn-link p-0 mt-2 text-decoration-none text-primary read-more-btn"
+                    data-title="Skyline Tower Nears Completion"
+                    data-content="The Skyline Tower is set to redefine the city skyline with its modern architecture and sustainable features."
+                  >
+                    Read more <i class="fas fa-arrow-right"></i>
+                  </button>
+                </div>
+              </div>
+            </div>
+            <div class="col-md-4 news-card" data-category="awards">
+              <div class="card glass-card border-0 shadow-lg h-100">
+                <div class="card-img-top-wrapper position-relative">
+                  <img
+                    src="images/Non-Americans Are Sharing The Weirdest Things That Americans Think Are Normal And It's A Lot To Process.jpeg"
+                    class="card-img-top rounded-top-4"
+                    alt="Award medal, trending award"
+                    style="object-fit: cover; height: 200px"
+                    loading="lazy"
+                  />
+                  <span class="img-badge"><i class="fas fa-medal"></i></span>
+                </div>
+                <div class="card-body">
+                  <h4 class="card-title mb-2">Best Contractor of the Year</h4>
+                  <p class="card-text">
+                    InfitechBuild was named Best Contractor of 2025 by the
+                    National Builders Association.
+                  </p>
+                  <div class="d-flex align-items-center gap-2 mt-3">
+                    <i class="far fa-calendar-alt text-warning"></i>
+                    <span class="text-muted small">March 2025</span>
+                  </div>
+                  <button
+                    class="btn btn-link p-0 mt-2 text-decoration-none text-primary read-more-btn"
+                    data-title="Best Contractor of the Year"
+                    data-content="We are honored to be recognized for our commitment to quality, safety, and client satisfaction."
+                  >
+                    Read more <i class="fas fa-arrow-right"></i>
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!--
+         Updates Section
+        <section class="mb-5">
+          <h2 class="gradient-text mb-4">Updates</h2>
+          <div class="row gy-4" id="updatesNews">
+            <div class="col-md-6 news-card" data-category="updates">
+              <div class="card glass-card border-0 shadow-lg h-100">
+                <div class="card-img-top-wrapper position-relative">
+                  <img
+                    src="https://images.unsplash.com/photo-1465101046530-73398c7f28ca?w=800&h=500&fit=crop&auto=format&q=90"
+                    class="card-img-top rounded-top-4"
+                    alt="Update"
+                    style="object-fit: cover; height: 200px"
+                  />
+                  <span class="img-badge"><i class="fas fa-sync-alt"></i></span>
+                </div>
+                <div class="card-body">
+                  <h4 class="card-title mb-2">Website Revamp</h4>
+                  <p class="card-text">
+                    We have launched a new website experience for easier
+                    navigation and more project insights.
+                  </p>
+                  <div class="d-flex align-items-center gap-2 mt-3">
+                    <i class="far fa-calendar-alt text-warning"></i>
+                    <span class="text-muted small">February 2025</span>
+                  </div>
+                  <button
+                    class="btn btn-link p-0 mt-2 text-decoration-none text-primary read-more-btn"
+                    data-bs-toggle="modal"
+                    data-bs-target="#newsModal"
+                    data-title="Website Revamp"
+                    data-content="Explore our new website for improved access to our services, news, and project galleries."
+                  >
+                    Read more <i class="fas fa-arrow-right"></i>
+                  </button>
+                </div>
+              </div>
+            </div>
+            <div class="col-md-6 news-card" data-category="updates">
+              <div class="card glass-card border-0 shadow-lg h-100">
+                <div class="card-img-top-wrapper position-relative">
+                  <img
+                    src="https://images.unsplash.com/photo-1464983953574-0892a716854b?w=800&h=500&fit=crop&auto=format&q=90"
+                    class="card-img-top rounded-top-4"
+                    alt="Update"
+                    style="object-fit: cover; height: 200px"
+                  />
+                  <span class="img-badge"><i class="fas fa-bullhorn"></i></span>
+                </div>
+                <div class="card-body">
+                  <h4 class="card-title mb-2">Client Portal Launch</h4>
+                  <p class="card-text">
+                    Our new client portal is live, offering real-time project
+                    tracking and document access.
+                  </p>
+                  <div class="d-flex align-items-center gap-2 mt-3">
+                    <i class="far fa-calendar-alt text-warning"></i>
+                    <span class="text-muted small">January 2025</span>
+                  </div>
+                  <button
+                    class="btn btn-link p-0 mt-2 text-decoration-none text-primary read-more-btn"
+                    data-bs-toggle="modal"
+                    data-bs-target="#newsModal"
+                    data-title="Client Portal Launch"
+                    data-content="Registered clients can now log in to track project progress, view documents, and communicate with our team directly."
+                  >
+                    Read more <i class="fas fa-arrow-right"></i>
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+        -->
+
+        <!-- Previous News Section -->
+        <section class="mb-5">
+          <h2 class="gradient-text mb-4">Previous News</h2>
+          <div class="row gy-4" id="previousNews">
+            <div class="col-md-4 news-card" data-category="previous">
+              <div class="card glass-card border-0 shadow-lg h-100">
+                <div class="card-img-top-wrapper position-relative">
+                  <img
+                    src="images/mexico-7596566_1280.jpg"
+                    class="card-img-top rounded-top-4"
+                    alt="Cityscape milestone, previous news"
+                    style="object-fit: cover; height: 200px"
+                    loading="lazy"
+                  />
+                  <span class="img-badge"
+                    ><i class="fas fa-flag-checkered"></i
+                  ></span>
+                </div>
+                <div class="card-body">
+                  <h4 class="card-title mb-2">
+                    2024 Project Milestone Achieved
+                  </h4>
+                  <p class="card-text">
+                    We reached a major milestone in 2024, completing the
+                    structural phase of the City Center Complex ahead of
+                    schedule.
+                  </p>
+                  <div class="d-flex align-items-center gap-2 mt-3">
+                    <i class="far fa-calendar-alt text-warning"></i>
+                    <span class="text-muted small">September 2024</span>
+                  </div>
+                  <button
+                    class="btn btn-link p-0 mt-2 text-decoration-none text-primary read-more-btn"
+                    data-title="2024 Project Milestone Achieved"
+                    data-content="The City Center Complex structural phase was completed two months early, thanks to our dedicated team and innovative construction methods. Stay tuned for the next phase!"
+                  >
+                    Read more <i class="fas fa-arrow-right"></i>
+                  </button>
+                </div>
+              </div>
+            </div>
+            <div class="col-md-4 news-card" data-category="previous">
+              <div class="card glass-card border-0 shadow-lg h-100">
+                <div class="card-img-top-wrapper position-relative">
+                  <img
+                    src="images/building-construction-new-skyscrapers.jpg "
+                    class="card-img-top rounded-top-4"
+                    alt="Skyscraper construction, previous news"
+                    style="object-fit: cover; height: 200px"
+                    loading="lazy"
+                  />
+                  <span class="img-badge"
+                    ><i class="fas fa-flag-checkered"></i
+                  ></span>
+                </div>
+                <div class="card-body">
+                  <h4 class="card-title mb-2">2024 Annual Report Released</h4>
+                  <p class="card-text">
+                    Our 2024 annual report highlights our growth, achievements,
+                    and future plans.
+                  </p>
+                  <div class="d-flex align-items-center gap-2 mt-3">
+                    <i class="far fa-calendar-alt text-warning"></i>
+                    <span class="text-muted small">December 2024</span>
+                  </div>
+                  <button
+                    class="btn btn-link p-0 mt-2 text-decoration-none text-primary read-more-btn"
+                    data-title="2024 Annual Report Released"
+                    data-content="Download our annual report to see our milestones, financials, and vision for the coming years."
+                  >
+                    Read more <i class="fas fa-arrow-right"></i>
+                  </button>
+                </div>
+              </div>
+            </div>
+            <div class="col-md-4 news-card" data-category="previous">
+              <div class="card glass-card border-0 shadow-lg h-100">
+                <div class="card-img-top-wrapper position-relative">
+                  <img
+                    src="images/sa-rapita-2483668_1280.jpg"
+                    class="card-img-top rounded-top-4"
+                    alt="Green estate, previous news"
+                    style="object-fit: cover; height: 200px"
+                    loading="lazy"
+                  />
+                  <span class="img-badge"><i class="fas fa-archive"></i></span>
+                </div>
+                <div class="card-body">
+                  <h4 class="card-title mb-2">
+                    Completed: Green Estate Project
+                  </h4>
+                  <p class="card-text">
+                    We successfully handed over the Green Estate residential
+                    project, now home to 200+ families.
+                  </p>
+                  <div class="d-flex align-items-center gap-2 mt-3">
+                    <i class="far fa-calendar-alt text-warning"></i>
+                    <span class="text-muted small">October 2024</span>
+                  </div>
+                  <button
+                    class="btn btn-link p-0 mt-2 text-decoration-none text-primary read-more-btn"
+                    data-title="Completed: Green Estate Project"
+                    data-content="The Green Estate project is a model for sustainable community living, featuring green spaces and energy-efficient homes."
+                  >
+                    Read more <i class="fas fa-arrow-right"></i>
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- Media Section -->
+        <section class="mb-5">
+          <h2 class="gradient-text mb-4">Media</h2>
+          <div class="row gy-4">
+            <div class="col-md-6">
+              <div class="glass-card p-3 shadow-lg h-100">
+                <h5 class="mb-3">
+                  <i class="fas fa-video text-warning me-2"></i>Featured Video
+                </h5>
+                <div class="ratio ratio-16x9 rounded-4 overflow-hidden">
+                  <iframe
+                    src="https://www.youtube.com/embed/YYDNaFrLnvg"
+                    title="InfitecBuild Project Video"
+                    allowfullscreen
+                  ></iframe>
+                </div>
+              </div>
+            </div>
+            <div class="col-md-6">
+              <div class="glass-card p-3 shadow-lg h-100">
+                <h5 class="mb-3">
+                  <i class="fas fa-images text-warning me-2"></i>Photo Gallery
+                </h5>
+                <div class="d-flex flex-wrap gap-2">
+                  <img
+                    src="images/solar-8499901_1280.jpg"
+                    class="rounded-3"
+                    style="width: 48%; object-fit: cover"
+                    alt="Solar panels on building roof"
+                    loading="lazy"
+                  />
+                  <img
+                    src="images/construction-8734283_1280.png"
+                    class="rounded-3"
+                    style="width: 48%; object-fit: cover"
+                    alt="Modern construction site"
+                    loading="lazy"
+                  />
+                  <img
+                    src="images/dubai-5740306_1280.jpg"
+                    class="rounded-3"
+                    style="width: 48%; object-fit: cover"
+                    alt="Dubai skyline"
+                    loading="lazy"
+                  />
+                  <img
+                    src="images/The Marketing is Coming from Inside the House (1).jpeg"
+                    class="rounded-3"
+                    style="width: 48%; object-fit: cover"
+                    alt="Modern house interior"
+                    loading="lazy"
+                  />
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+      </div>
+    </main>
+
+    <!-- News Modal -->
+    <div
+      class="modal fade"
+      id="newsModal"
+      tabindex="-1"
+      aria-labelledby="newsModalLabel"
+      aria-hidden="true"
+      aria-modal="true"
+      role="dialog"
+    >
+      <div class="modal-dialog modal-lg modal-dialog-centered">
+        <div class="modal-content glass-card">
+          <div class="modal-header">
+            <h5 class="modal-title" id="newsModalLabel"></h5>
+            <button
+              type="button"
+              class="btn-close"
+              data-bs-dismiss="modal"
+              aria-label="Close"
+            ></button>
+          </div>
+          <div class="modal-body" id="newsModalContent"></div>
+        </div>
+      </div>
+    </div>
+
+     <!-- Footer -->
+    <footer-component></footer-component>
+    <script src="js/footer-component.js"></script>
+    <!-- Bootstrap JavaScript -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/index.js"></script>
+    <script src="js/news.js"></script>
+    <script>
+      // Hide loader after page load
+      window.addEventListener('load', function () {
+        const loader = document.querySelector('.loader-overlay');
+        if (loader) loader.style.display = 'none';
+      });
+
+      // Modal focus management for accessibility
+      const newsModal = document.getElementById('newsModal');
+      if (newsModal) {
+        newsModal.addEventListener('shown.bs.modal', function () {
+          const closeBtn = newsModal.querySelector('.btn-close');
+          if (closeBtn) closeBtn.focus();
+        });
+      }
+
+      // event delegation for all .read-more-btn buttons
+      document.addEventListener('click', function (e) {
+        const btn = e.target.closest('.read-more-btn');
+        if (btn) {
+          e.preventDefault();
+          // Set modal title and content
+          const title = btn.getAttribute('data-title') || '';
+          const content = btn.getAttribute('data-content') || '';
+          const modalTitle = document.getElementById('newsModalLabel');
+          const modalContent = document.getElementById('newsModalContent');
+          if (modalTitle) modalTitle.textContent = title;
+          if (modalContent) modalContent.textContent = '';
+          if (modalContent) {
+            // If content contains HTML, use innerHTML, else textContent
+            if (/<[a-z][\s\S]*>/i.test(content)) {
+              modalContent.innerHTML = content;
+            } else {
+              modalContent.textContent = content;
+            }
+          }
+          // Show modal using Bootstrap's JS API
+          if (window.bootstrap && newsModal) {
+            const modal = bootstrap.Modal.getOrCreateInstance(newsModal);
+            modal.show();
+          }
+        }
+      });
+    </script>
+  </body>
+</html>

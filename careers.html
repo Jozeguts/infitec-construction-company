@@ -1,0 +1,530 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+     <link rel="icon" type="image/jpeg" href="images/Logo.jpg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>InfitechBuild Construction Company - Building Your Vision</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/index.css" />
+    <!-- Font Awesome for icons -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css"
+    />
+    <!-- Animate.css for animations -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"
+    />
+  </head>
+
+  <body>
+    <!-- Navigation -->
+    <navbar-component></navbar-component>
+    <script src="js/navbar-component.js"></script>
+
+    <!--Loader effect-->
+    <div class="loader-overlay">
+      <div class="modern-loader">
+        <div class="dot dot1"></div>
+        <div class="dot dot2"></div>
+        <div class="dot dot3"></div>
+        <div class="dot dot1"></div>
+        <div class="dot dot2"></div>
+        <div class="dot dot3"></div>
+      </div>
+    </div>
+
+    <!-- Careers Hero Section -->
+    <section
+      class="careers-hero-section py-5 text-center text-white position-relative"
+      style="
+        background: linear-gradient(90deg, #1b1114 60%, #003366 100%);
+        margin-top: 70px;
+        overflow: hidden;
+        background-attachment:fixed;
+        height: 400px;
+        width: 100%;
+      "
+    >
+      <div class="container position-relative" style="z-index: 2">
+        <h1
+          class="display-5 fw-bold mb-3 animate__animated animate__fadeInDown"
+          style="color: aliceblue"
+        >
+          Careers at InfitechBuild
+        </h1>
+        <p
+          class="lead mb-3 animate__animated animate__fadeInUp"
+          style="color: aliceblue"
+        >
+          Join our team and help build the future of construction in Uganda and
+          beyond.
+        </p>
+        <a
+          href="#openings"
+          class="btn btn-warning btn-lg px-4 fw-bold animate__animated animate__fadeInUp"
+          style="color: #800020"
+          >View Positions <i class="fas fa-arrow-down ms-2"></i
+        ></a>
+      </div>
+      <div
+        class="careers-hero-bg position-absolute top-0 start-0 w-100 h-100"
+        style="
+          background: url('images/engineer-1612104_1280.jpg') center/cover
+            no-repeat fixed;
+          opacity: 0.08;
+          z-index: 1;
+        "
+      ></div>
+    </section>
+
+    <!-- Company Culture Section -->
+    <section class="culture-section py-5 bg-white border-top">
+      <div class="container">
+        <div class="row justify-content-center mb-4">
+          <div class="col-lg-8 text-center">
+            <h2 class="section-title mb-3">Our Culture & Values</h2>
+            <p class="lead">
+              We believe in empowering our people, fostering innovation, and
+              making a positive impact in our communities.
+            </p>
+          </div>
+        </div>
+        <div class="row g-4 align-items-center">
+          <div class="col-md-6">
+            <ul class="list-group list-group-flush fs-5 mb-0">
+              <li class="list-group-item bg-transparent">
+                <i class="fas fa-check-circle text-success me-2"></i> Diversity,
+                Equity & Inclusion
+              </li>
+              <li class="list-group-item bg-transparent">
+                <i class="fas fa-check-circle text-success me-2"></i> Continuous
+                Learning & Growth
+              </li>
+              <li class="list-group-item bg-transparent">
+                <i class="fas fa-check-circle text-success me-2"></i> Community
+                Engagement
+              </li>
+              <li class="list-group-item bg-transparent">
+                <i class="fas fa-check-circle text-success me-2"></i>
+                Sustainability & Innovation
+              </li>
+              <li class="list-group-item bg-transparent">
+                <i class="fas fa-check-circle text-success me-2"></i> Work-Life
+                Balance
+              </li>
+            </ul>
+          </div>
+          <div class="col-md-6 text-center">
+            <img
+              src="images/Engineer3.jpg"
+              alt="Company Culture"
+              class="img-fluid rounded shadow-lg"
+              style="max-height: 320px; object-fit: cover"
+            />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Why Work With Us Section -->
+    <section class="why-work-section py-5 bg-light border-top">
+      <div class="container">
+        <div class="row justify-content-center mb-4">
+          <div class="col-lg-8 text-center">
+            <h2 class="section-title mb-3">Why Work With InfitechBuild?</h2>
+            <p class="lead">
+              We value talent, innovation, and a passion for excellence.
+              Discover what makes us a great place to grow your career.
+            </p>
+          </div>
+        </div>
+        <div class="row g-4">
+          <div class="col-md-4">
+            <div
+              class="card h-100 shadow-sm border-0 text-center animate__animated animate__fadeInUp"
+            >
+              <div class="card-body">
+                <i class="fas fa-users fa-3x mb-3 " style="color: #003366;"></i>
+                <h5 class="card-title mb-2">Collaborative Culture</h5>
+                <p class="card-text">
+                  Work with a diverse, supportive team that values your ideas
+                  and contributions.
+                </p>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-4">
+            <div
+              class="card h-100 shadow-sm border-0 text-center animate__animated animate__fadeInUp"
+              style="animation-delay: 0.2s"
+            >
+              <div class="card-body">
+                <i class="fas fa-lightbulb fa-3x mb-3 text-warning"></i>
+                <h5 class="card-title mb-2">Growth & Learning</h5>
+                <p class="card-text">
+                  Access training, mentorship, and opportunities to advance your
+                  skills and career.
+                </p>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-4">
+            <div
+              class="card h-100 shadow-sm border-0 text-center animate__animated animate__fadeInUp"
+              style="animation-delay: 0.4s"
+            >
+              <div class="card-body">
+                <i class="fas fa-hand-holding-usd fa-3x mb-3 text-success"></i>
+                <h5 class="card-title mb-2">Competitive Benefits</h5>
+                <p class="card-text">
+                  Enjoy fair compensation, health coverage, and recognition for
+                  your achievements.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Open Positions Section -->
+    <section
+      id="openings"
+      class="open-positions-section py-5 bg-white border-top"
+    >
+      <div class="container">
+        <div class="row justify-content-center mb-4">
+          <div class="col-lg-8 text-center">
+            <h2 class="section-title mb-3">Opportunities At InfitecBuild</h2>
+            <p class="lead">
+              We're always looking for talented professionals. Explore our open
+              positions below.
+            </p>
+          </div>
+        </div>
+        <div class="row justify-content-center g-4">
+          <!--Position 1 -->
+          <div class="col-md-6 col-lg-4">
+            <div
+              class="card h-100 border-0 shadow-sm animate__animated animate__fadeInUp"
+            >
+              <div class="card-body">
+                <h5 class="card-title">Site Engineers</h5>
+                <p class="card-text small text-muted">
+                  Full-time | Durban, SouthAfrica
+                </p>
+                <ol class="mb-2">
+                  <li>
+                    Oversee daily site operations and ensure quality standards
+                  </li>
+                  <li>Coordinate with project managers and contractors</li>
+                  <li>Degree in Civil Engineering or related field</li>
+                </ol>
+               <!-- <a href="#apply" class="btn btn-primary btn-sm">Apply Now</a>-->
+              </div>
+            </div>
+          </div>
+          <!--Position 2 -->
+          <div class="col-md-6 col-lg-4">
+            <div
+              class="card h-100 border-0 shadow-sm animate__animated animate__fadeInUp"
+              style="animation-delay: 0.2s"
+            >
+              <div class="card-body">
+                <h5 class="card-title">Architectural Designers</h5>
+                <p class="card-text small text-muted">
+                  Full-time | Remote/Hybrid
+                </p>
+                <ol class="mb-2">
+                  <li>Develop creative building designs and plans</li>
+                  <li>Work with clients and engineering teams</li>
+                  <li>Proficiency in AutoCAD, Revit, or similar</li>
+                </ol>
+                 <!-- <a href="#apply" class="btn btn-primary btn-sm">Apply Now</a>-->
+              </div>
+            </div>
+          </div>
+          <!--Position 3 -->
+          <div class="col-md-6 col-lg-4">
+            <div
+              class="card h-100 border-0 shadow-sm animate__animated animate__fadeInUp"
+              style="animation-delay: 0.4s"
+            >
+              <div class="card-body">
+                <h5 class="card-title">Project Managers</h5>
+                <p class="card-text small text-muted">
+                  Full-time | Pretoria, SouthAfrica
+                </p>
+                <ol class="mb-2">
+                  <li>Lead project planning, budgeting, and execution</li>
+                  <li>Strong leadership and communication skills</li>
+                  <li>PMP certification is a plus</li>
+                </ol>
+                 <!-- <a href="#apply" class="btn btn-primary btn-sm">Apply Now</a>-->
+              </div>
+            </div>
+          </div>
+          <!--Position 4 -->
+          <div class="col-md-6 col-lg-4">
+            <div
+              class="card h-100 border-0 shadow-sm animate__animated animate__fadeInUp"
+              style="animation-delay: 0.6s"
+            >
+              <div class="card-body">
+                <h5 class="card-title">Quantity Surveyor</h5>
+                <p class="card-text small text-muted">
+                  Full-time | Durban, SouthAfrica
+                </p>
+                <ol class="mb-2">
+                  <li>Prepare cost estimates and manage budgets</li>
+                  <li>Work closely with project teams and clients</li>
+                  <li>Relevant degree and experience required</li>
+                </ol>
+                 <!-- <a href="#apply" class="btn btn-primary btn-sm">Apply Now</a>-->
+              </div>
+            </div>
+          </div>
+          <!--Position 5 -->
+          <div class="col-md-6 col-lg-4">
+            <div
+              class="card h-100 border-0 shadow-sm animate__animated animate__fadeInUp"
+              style="animation-delay: 0.8s"
+            >
+              <div class="card-body">
+                <h5 class="card-title">Health & Safety Officers</h5>
+                <p class="card-text small text-muted">
+                  Full-time | Various Sites
+                </p>
+                <ol class="mb-2">
+                  <li>Implement and monitor safety protocols</li>
+                  <li>Conduct site inspections and training</li>
+                  <li>Certification in occupational safety preferred</li>
+                </ol>
+               <!-- <a href="#apply" class="btn btn-primary btn-sm">Apply Now</a>-->
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Application Form Section 
+    <section
+      id="apply"
+      class="application-form-section py-5 bg-light border-top"
+    >
+      <div class="container">
+        <div class="row justify-content-center mb-4">
+          <div class="col-lg-8 text-center">
+            <h2 class="section-title mb-3">Apply to Join Our Team</h2>
+            <p class="lead">
+              Submit your application and we’ll get in touch if your profile
+              matches our needs.
+            </p>
+          </div>
+        </div>
+        <div class="row justify-content-center">
+          <div class="col-lg-8">
+            <form
+              class="p-4 rounded shadow-sm bg-white"
+              method="post"
+              enctype="multipart/form-data"
+              action="submit_application.php"
+            >
+              <div class="row g-3">
+                <div class="col-md-6">
+                  <label for="name" class="form-label">Full Name</label>
+                  <input
+                    type="text"
+                    class="form-control"
+                    id="name"
+                    name="name"
+                    required
+                  />
+                </div>
+                <div class="col-md-6">
+                  <label for="email" class="form-label">Email Address</label>
+                  <input
+                    type="email"
+                    class="form-control"
+                    id="email"
+                    name="email"
+                    required
+                  />
+                </div>
+                <div class="col-md-6">
+                  <label for="phone" class="form-label">Phone Number</label>
+                  <input
+                    type="tel"
+                    class="form-control"
+                    id="phone"
+                    name="phone"
+                    required
+                  />
+                </div>
+                <div class="col-md-6">
+                  <label for="position" class="form-label"
+                    >Position Applied For</label
+                  >
+                  <select
+                    class="form-select"
+                    id="position"
+                    name="position"
+                    required
+                  >
+                    <option value="">Select Position</option>
+                    <option>Site Engineer</option>
+                    <option>Architectural Designer</option>
+                    <option>Project Manager</option>
+                    <option>Quantity Surveyor</option>
+                    <option>Health & Safety Officer</option>
+                    <option>Other</option>
+                  </select>
+                </div>
+                <div class="col-12">
+                  <label for="cv" class="form-label">Upload CV/Resume</label>
+                  <input
+                    type="file"
+                    class="form-control"
+                    id="cv"
+                    name="cv"
+                    accept=".pdf,.doc,.docx"
+                    required
+                  />
+                </div>
+                <div class="col-12">
+                  <label for="message" class="form-label"
+                    >Cover Letter / Message</label
+                  >
+                  <textarea
+                    class="form-control"
+                    id="message"
+                    name="message"
+                    rows="4"
+                    placeholder="Tell us about yourself and why you want to join InfitecBuild..."
+                    required
+                  ></textarea>
+                </div>
+              </div>
+              <div class="mt-4 text-center">
+                <button type="submit" class="btn btn-primary btn-lg px-5">
+                  Submit Application
+                </button>
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+-->
+    <!-- Employee Testimonials Section -->
+    <section class="testimonials-section py-5 bg-white border-top">
+      <div class="container">
+        <div class="row justify-content-center mb-4">
+          <div class="col-lg-8 text-center">
+            <h2 class="section-title mb-3">Employee Testimonials</h2>
+            <p class="lead">
+              Hear from our team about what it's like to work at InfitecBuild.
+            </p>
+          </div>
+        </div>
+        <div class="row g-4 justify-content-center">
+          <div class="col-md-6 col-lg-4">
+            <div
+              class="card h-100 border-0 shadow-sm animate__animated animate__fadeInUp"
+            >
+              <div class="card-body">
+                <div class="d-flex align-items-center mb-3">
+                  <img
+                    src="images/projectmanager.jpg"
+                    alt="Testimonial"
+                    class="rounded-circle me-3"
+                    style="width: 56px; height: 56px; object-fit: cover"
+                  />
+                  <div>
+                    <h6 class="mb-0">Law Chivhiko</h6>
+                    <small class="text-muted">Project Manager</small>
+                  </div>
+                </div>
+                <blockquote class="blockquote mb-0">
+                  <p>
+                    “InfitechBuild has given me the opportunity to lead exciting
+                    projects and grow my career. The team is supportive and the
+                    culture is truly collaborative.”
+                  </p>
+                </blockquote>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-6 col-lg-4">
+            <div
+              class="card h-100 border-0 shadow-sm animate__animated animate__fadeInUp"
+              style="animation-delay: 0.2s"
+            >
+              <div class="card-body">
+                <div class="d-flex align-items-center mb-3">
+                  <img
+                    src="images/architect.jpg"
+                    alt="Testimonial"
+                    class="rounded-circle me-3"
+                    style="width: 56px; height: 56px; object-fit: cover"
+                  />
+                  <div>
+                    <h6 class="mb-0">Mr. Shahil</h6>
+                    <small class="text-muted">Architectural Designer</small>
+                  </div>
+                </div>
+                <blockquote class="blockquote mb-0">
+                  <p>
+                    “I love the focus on innovation and learning. There’s always
+                    a new challenge and the company invests in our development.”
+                  </p>
+                </blockquote>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-6 col-lg-4">
+            <div
+              class="card h-100 border-0 shadow-sm animate__animated animate__fadeInUp"
+              style="animation-delay: 0.4s"
+            >
+              <div class="card-body">
+                <div class="d-flex align-items-center mb-3">
+                  <img
+                    src="images/siteengineer.jpg"
+                    alt="Testimonial"
+                    class="rounded-circle me-3"
+                    style="width: 56px; height: 56px; object-fit: cover"
+                  />
+                  <div>
+                    <h6 class="mb-0">Forbes Kamba</h6>
+                    <small class="text-muted">Site Engineer</small>
+                  </div>
+                </div>
+                <blockquote class="blockquote mb-0">
+                  <p>
+                    “The projects are meaningful and I feel valued for my work.
+                    InfitechBuild is a great place to build a career.”
+                  </p>
+                </blockquote>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer-component></footer-component>
+    <script src="js/footer-component.js"></script>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/index.js"></script>
+  </body>
+</html>
